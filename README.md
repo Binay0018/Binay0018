@@ -25,5 +25,5 @@
 
 ## 📫 Connect with me
 
-- LinkedIn: (add link)
+- LinkedIn: https://www.linkedin.com/in/binay-kumar-pal-000426269/
 - GitHub: https://github.com/Binay0018
