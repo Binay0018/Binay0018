@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Binay Pal
 
-<!--
-**Binay0018/Binay0018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 BTech CSE (IoT & Cyber Security)  
+💡 Passionate about AI, Blockchain & Full Stack Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Projects
+
+- 🛡️ SHEild – Women Safety App (AI + Blockchain)
+- ✈️ AI Trip Planner (React + Gemini API)
+- 🌾 Agri AI (Flask + ML)
+- 💪 FlexFit (Workout + Diet System)
+
+---
+
+## 🛠️ Tech Stack
+
+- 💻 Languages: C, Java, Python, JavaScript
+- 🌐 Web: React, Node.js, Express
+- 🧠 AI/ML: Python, ML Models
+- 🗄️ DB: MySQL, MongoDB, PostgreSQL
+
+---
+
+## 📫 Connect with me
+
+- LinkedIn: (add link)
+- GitHub: https://github.com/Binay0018
