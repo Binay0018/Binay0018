@@ -177,18 +177,6 @@
 
 ---
 
-## Contribution Activity
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Binay0018/Binay0018/output/github-contribution-grid-snake-dark.svg"
-    alt="Contribution Snake Animation"
-    width="100%"
-  />
-</p>
-
----
-
 <p align="center">
   <b>💡 "Building today, innovating tomorrow."</b>
 </p>
